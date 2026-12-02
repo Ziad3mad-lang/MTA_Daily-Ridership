@@ -1,12 +1,12 @@
 # MTA Daily Ridership Analysis & Forecasting
 
-Project Overview
+##Project Overview
 This project analyzes daily ridership and traffic data from the Metropolitan Transportation Authority (MTA) to understand how transportation activity changed during and after the COVID-19 disruption.
 
 It examines daily trends across multiple MTA services, compares activity with comparable pre-pandemic days, identifies calendar-related patterns and unusual observations, and develops a short-term subway ridership forecast.
 
 The analysis covers 1 March 2020 to 31 October 2024.
-Project Objectives
+##Project Objectives
 - Clean and validate the daily ridership dataset.
 - Analyze daily and monthly ridership trends across MTA services.
 - Compare service activity with comparable pre-pandemic-day levels.
@@ -14,13 +14,13 @@ Project Objectives
 - Detect unusual subway ridership observations.
 - Forecast short-term subway ridership.
 - Present findings through Excel, Power BI, and Tableau dashboards.
-Team Members
+##Team Members
 - Ziad Emad — Team Leader
 - Amr Mohsen
 - Abdullah Safwat
 - Gerges Nagih
 - Nourhan Sayed
-Team Responsibilities
+##Team Responsibilities
 Responsibility	Student
 Data Cleaning	Amr Mohsen
 Excel Dashboard	Gerges Nagih
@@ -32,9 +32,9 @@ Python	Nourhan Sayed
 Business Questions	Abdullah Safwat
 PowerPoint Presentation	Ziad Emad
 
-Instructor
+##Instructor
 Fatimah Farouk
-Tools & Technologies
+##Tools & Technologies
 - Python / Google Colab — Data preparation, exploratory analysis, statistical analysis, visualizations, and forecasting.
 - Pandas and NumPy — Data manipulation and numerical operations.
 - Matplotlib and Seaborn — Data visualization.
@@ -46,7 +46,7 @@ Tools & Technologies
 - DAX — Measures and calculations.
 - Tableau — Data visualization and dashboards.
 - GitHub — Project collaboration and version control.
-Dataset Overview
+##Dataset Overview
 The primary source file is MTA_Daily_Ridership.csv.
 Dataset Attribute	Details
 Date Range	1 March 2020 – 31 October 2024
