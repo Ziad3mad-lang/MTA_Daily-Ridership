@@ -34,9 +34,13 @@ Ziad Emad (Team Leader)
 [Fatimah farouk]
 
 ## Tools
+- Excel
 - Power BI
 - Power Query
 - DAX
+- Tableau
+- gg
+- Colab
 - GitHub
 
 ## Project Status
