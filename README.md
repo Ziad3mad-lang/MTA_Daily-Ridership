@@ -12,10 +12,10 @@ This project analyzes daily ridership data from the Metropolitan Transportation 
 
 ## Team Members
 Ziad Emad (Team Leader)
-Amr Mohsen
-Abdullah Safwat
-Gerges Nagih
-Nourhan Sayed
+/  Amr Mohsen
+/  Abdullah Safwat
+/  Gerges Nagih
+/  Nourhan Sayed
 
 | Responsibility | Student |
 |---|---|
