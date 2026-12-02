@@ -11,14 +11,24 @@ This project analyzes daily ridership data from the Metropolitan Transportation 
 - Build an interactive Power BI dashboard.
 
 ## Team Members
+Ziad Emad (Team Leader)
+Amr Mohsen
+Abdullah Safwat
+Gerges Nagih
+Nourhan Sayed
 
-| Student | Responsibility |
+| Responsibility | Student |
 |---|---|
-|Amr Mohsen | Data Cleaning |
-|Abdullah Safwat | Data Analysis |
-|Nourhan Sayed | Forecasting |
-|Girgis Nagih | Dashboard Development |
-|ziad Emad(Team Leader) | Documentation & Presentation |
+|Data cleaning  | Amr Mohsen  |
+|Dashboard Excel |Gerges Nagih|
+|Power BI Modeling and DAX| Ziad Emad  |
+|Power BI VIS(Prediction) | Ziad Emad and Nourhan Sayed |
+|DASHBOARD Tableau | Abdullah safwat|
+|SQL | Amr mohsen|
+|Python | Nourhan Sayed|
+|Questions | Abdullah safwat|
+|Power Point |Ziad Emad|
+
 
 ## Instructor
 [Fatimah farouk]
